@@ -136,14 +136,5 @@ This kind of low-power, real-time FPGA-based recognition system is directly rele
 ## Author
 
 **Krishna Kumar Sahu**
-M.Tech, VLSI Design & Embedded Systems
-Department of Electronics & Communication Engineering
-National Institute of Technology, Raipur
 
-Under the supervision of **Dr. Mayur Katwe**, Assistant Professor, Dept. of ECE, NIT Raipur
 
----
-
-## Acknowledgements
-
-Thanks to the Department of Electronics & Communication Engineering, NIT Raipur, for the lab resources and support that made the hardware implementation and testing possible.
